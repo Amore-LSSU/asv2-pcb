@@ -1,0 +1,22 @@
+(version 1)
+# S.BUS-less ESC/servo headers form one 2.54 mm block on purpose
+(rule "servo header block"
+  (condition "(A.Reference == 'J25' || A.Reference == 'J26' || A.Reference == 'J27' || A.Reference == 'J28' || A.Reference == 'J29' || A.Reference == 'J30') && (B.Reference == 'J25' || B.Reference == 'J26' || B.Reference == 'J27' || B.Reference == 'J28' || B.Reference == 'J29' || B.Reference == 'J30')")
+  (constraint courtyard_clearance (min -3mm)))
+# the RC receiver plugs into three 1x11 sockets 2.54 mm apart
+(rule "receiver socket"
+  (condition "(A.Reference == 'J34' || A.Reference == 'J35' || A.Reference == 'J36') && (B.Reference == 'J34' || B.Reference == 'J35' || B.Reference == 'J36')")
+  (constraint courtyard_clearance (min -3mm)))
+# Kelvin net ties sit on their shunt's pad
+(rule "net tie on shunt"
+  (condition "A.Reference == 'NT*' || B.Reference == 'NT*'")
+  (constraint courtyard_clearance (min -5mm)))
+# high-current copper never necks below 1.0 mm on the outer layers
+(rule "hc neck"
+  (layer outer)
+  (condition "A.NetName == 'VIN_RAW' || A.NetName == 'VIN_F' || A.NetName == 'VIN_D' || A.NetName == 'HS_SEN' || A.NetName == 'VSYS' || A.NetName == 'B12_SW' || A.NetName == 'B24_SW1' || A.NetName == 'B24_SW2' || A.NetName == 'B24_RS' || A.NetName == 'B5_SW' || A.NetName == '+12V' || A.NetName == '+24V' || A.NetName == '+5V' || A.NetName == 'OUT_JETSON' || A.NetName == 'OUT_PUMP' || A.NetName == 'PUMP_VS'")
+  (constraint connection_width (min 1.0mm)))
+# JLC 2 oz outer copper: PTH annular ring >= 0.254 mm (vias are drilled, not pads)
+(rule "pth ring"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X > 0.45mm")
+  (constraint annular_width (min 0.25mm)))
