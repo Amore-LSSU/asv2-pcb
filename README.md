@@ -7,6 +7,9 @@ replaces the old two-Teensy NEMO board and fits the same 152 × 144 mm slot. It 
 - `kicad/`: the project (open `superior-pdb.kicad_pro`)
 - `lib/`: LCSC symbols and footprints used by the project
 
+The [user manual](https://docs.google.com/document/d/1oRVi7pmNaxK7CfFFvk0WK1kns6skMMZQFhnvc29K9vo/edit)
+covers the circuits, wiring, operation and firmware requirements.
+
 ## What it does
 
 | Block | Part |
