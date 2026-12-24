@@ -1,5 +1,5 @@
 (kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0") (uuid "35dc5675-fd8f-5df1-ad30-da1d773f7ff9") (paper "A3")
-(title_block (title "ASV Superior II power & control board") (date "2026-11-27") (rev "A") (company "Team AMORE, Lake Superior State University") (comment 1 "ESP32-S3, generated from design.py"))
+(title_block (title "ASV Superior II power & control board") (date "2026-11-27") (rev "A") (company "Team AMORE, Lake Superior State University"))
 (lib_symbols)
 (sheet (at 30 40) (size 90 35) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "acaf3e9f-4f92-5eaa-afa9-1cd5a7fcf6ed") (property "Sheetname" "power_in" (at 30 39.3 0) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "power_in.kicad_sch" (at 30 75.6 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "superior-pdb" (path "/35dc5675-fd8f-5df1-ad30-da1d773f7ff9" (page "2")))))
 (text "Power input, protection, input power monitor" (exclude_from_sim no) (at 32 57 0) (effects (font (size 2 2)) (justify left)) (uuid "cea1c544-8624-523e-94c1-263dd3ded969"))

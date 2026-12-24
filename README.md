@@ -6,7 +6,6 @@ replaces the old two-Teensy NEMO board and fits the same 152 × 144 mm slot. It 
 
 - `kicad/`: the project (open `superior-pdb.kicad_pro`)
 - `lib/`: LCSC symbols and footprints used by the project
-- `fab/`: gerbers, BOM, placement files, schematic PDF, STEP model and renders
 
 ## What it does
 
